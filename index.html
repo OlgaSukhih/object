@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Object Pronouns — упражнения и теория | Английская грамматика</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f6f9fc 0%, #eef2f5 100%);
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            padding: 2rem 1rem;
+            color: #1a2c3e;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* карточки и секции */
+        .card {
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(0px);
+            border-radius: 2rem;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.02);
+            padding: 1.8rem 2rem;
+            margin-bottom: 2rem;
+            transition: all 0.2s ease;
+            border: 1px solid rgba(156, 188, 210, 0.3);
+        }
+
+        h1 {
+            font-size: 2.4rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1f4e6e, #2b6c8f);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.3px;
+            margin-bottom: 0.5rem;
+            display: inline-block;
+        }
+
+        .sub {
+            color: #4a6f8a;
+            border-left: 4px solid #6c9ebf;
+            padding-left: 1rem;
+            margin-top: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        h2 {
+            font-size: 1.7rem;
+            font-weight: 600;
+            margin: 1.5rem 0 1rem 0;
+            color: #1f4a64;
+            border-bottom: 3px solid #c1dfed;
+            display: inline-block;
+            padding-bottom: 0.2rem;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            margin: 1.2rem 0 0.8rem 0;
+            color: #2c5a77;
+        }
+
+        .grammar-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: space-between;
+            margin: 1.5rem 0;
+        }
+
+        .table-box {
+            flex: 1;
+            min-width: 240px;
+            background: #f1f7fb;
+            border-radius: 1.5rem;
+            padding: 1rem;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+
+        .usage-box {
+            flex: 1.2;
+            background: #f9f3e8;
+            border-radius: 1.5rem;
+            padding: 1rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 1rem;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 0.6rem 0.5rem;
+            border-bottom: 1px solid #cbdbe2;
+        }
+
+        th {
+            font-weight: 700;
+            color: #1c4e6e;
+        }
+
+        .highlight {
+            background: #eaf4fa;
+            font-weight: 500;
+        }
+
+        .examples {
+            background: #fef7e0;
+            padding: 1rem 1.2rem;
+            border-radius: 1.2rem;
+            margin: 1rem 0;
+        }
+
+        .example-line {
+            font-family: 'SF Mono', 'Fira Code', monospace;
+            font-size: 1rem;
+            margin: 0.4rem 0;
+        }
+
+        .wrong-right {
+            background: #e1f0f7;
+            padding: 0.8rem 1.2rem;
+            border-radius: 1rem;
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+
+        .task {
+            background: #ffffff;
+            border-radius: 1.5rem;
+            padding: 0.8rem 0 1.2rem 0;
+        }
+
+        .question-item {
+            background: #fafdff;
+            border-radius: 1.2rem;
+            padding: 0.6rem 1rem;
+            margin: 0.5rem 0;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.6rem;
+            border: 1px solid #e3edf4;
+            transition: all 0.1s;
+        }
+
+        .question-text {
+            font-size: 1rem;
+            font-weight: 500;
+            background: #eef3f8;
+            padding: 0.2rem 0.8rem;
+            border-radius: 2rem;
+            min-width: 150px;
+        }
+
+        select, input {
+            padding: 0.5rem 0.8rem;
+            border-radius: 2rem;
+            border: 1px solid #bdd4e2;
+            background: white;
+            font-size: 0.95rem;
+            font-family: inherit;
+            cursor: pointer;
+            transition: 0.1s;
+        }
+
+        select:focus, input:focus {
+            outline: none;
+            border-color: #2d7faa;
+            box-shadow: 0 0 0 2px rgba(45,127,170,0.2);
+        }
+
+        button {
+            background: #2d7faa;
+            border: none;
+            padding: 0.7rem 1.9rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 3rem;
+            color: white;
+            cursor: pointer;
+            transition: 0.2s;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            margin-top: 1rem;
+            margin-right: 1rem;
+        }
+
+        button:hover {
+            background: #1f5f82;
+            transform: translateY(-2px);
+        }
+
+        .reset-btn {
+            background: #5b7f95;
+        }
+
+        .reset-btn:hover {
+            background: #3e6279;
+        }
+
+        .result-area {
+            margin-top: 1rem;
+            background: #eef2fa;
+            border-radius: 1.2rem;
+            padding: 0.8rem 1.4rem;
+            font-weight: 500;
+            border-left: 5px solid #2d7faa;
+        }
+
+        .correct {
+            color: #19764b;
+            background: #e0f3e9;
+        }
+
+        .wrong {
+            color: #b13a3a;
+        }
+
+        .inline-code {
+            background: #eef2f5;
+            font-family: monospace;
+            font-size: 0.9rem;
+            padding: 0.2rem 0.4rem;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            color: #6e8ea5;
+        }
+
+        @media (max-width: 700px) {
+            .card {
+                padding: 1.2rem;
+            }
+            .question-item {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- ЗАГОЛОВОК И ТЕОРИЯ -->
+    <div class="card">
+        <h1>📘 Object Pronouns</h1>
+        <div class="sub">Объектные местоимения — заменяют объект (кого? что? кому?)</div>
+
+        <div class="grammar-grid">
+            <div class="table-box">
+                <h3 style="margin-top:0;">Таблица</h3>
+                <table>
+                    <thead>
+                        <tr><th>Subject (кто?)</th><th>Object (кого? что?)</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>I</td><td class="highlight">me</td></tr>
+                        <tr><td>you</td><td>you</td></tr>
+                        <tr><td>he</td><td>him</td></tr>
+                        <tr><td>she</td><td>her</td></tr>
+                        <tr><td>it</td><td>it</td></tr>
+                        <tr><td>we</td><td>us</td></tr>
+                        <tr><td>they</td><td>them</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="usage-box">
+                <h3 style="margin-top:0;">📍 Где используются?</h3>
+                <p>Object pronouns стоят <strong>после глагола</strong> или <strong>после предлога</strong>.</p>
+                <div class="examples">
+                    <div class="example-line">✔️ <strong>После глагола:</strong> I see <em>him</em>. &nbsp; She likes <em>me</em>.</div>
+                    <div class="example-line">✔️ <strong>После предлога:</strong> This is for <em>you</em>. &nbsp; Give it to <em>me</em>.</div>
+                </div>
+                <div class="wrong-right">
+                    ❌ Неправильно: I see <s>he</s> &nbsp;&nbsp;| ✅ Правильно: I see <strong>him</strong>
+                </div>
+            </div>
+        </div>
+
+        <h3>📌 Примеры после глагола</h3>
+        <div class="examples" style="background:#e9f3f9;">
+            <div class="example-line">▪ I see <strong>him</strong>.</div>
+            <div class="example-line">▪ She likes <strong>me</strong>.</div>
+            <div class="example-line">▪ We know <strong>them</strong>.</div>
+            <div class="example-line">▪ They help <strong>us</strong>.</div>
+            <div class="example-line">▪ He calls <strong>her</strong>.</div>
+        </div>
+
+        <h3>📌 Примеры после предлога</h3>
+        <div class="examples" style="background:#e9f3f9;">
+            <div class="example-line">▪ This is for <strong>you</strong>.</div>
+            <div class="example-line">▪ Give it to <strong>me</strong>.</div>
+            <div class="example-line">▪ She is with <strong>him</strong>.</div>
+            <div class="example-line">▪ The gift is from <strong>them</strong>.</div>
+            <div class="example-line">▪ Come with <strong>us</strong>.</div>
+        </div>
+    </div>
+
+    <!-- ЗАДАНИЕ 1 — ВЫБЕРИ ПРАВИЛЬНОЕ МЕСТОИМЕНИЕ -->
+    <div class="card">
+        <h2>📝 Задание 1 — выбери правильное местоимение</h2>
+        <p style="margin-bottom: 1rem;">Выбери: <span class="inline-code">me, him, her, us, them, you, it</span></p>
+        <div id="task1-container" class="task"></div>
+        <div>
+            <button id="checkTask1Btn">✅ Проверить задание 1</button>
+            <button id="resetTask1Btn" class="reset-btn">⟳ Сбросить ответы</button>
+        </div>
+        <div id="result1" class="result-area"></div>
+    </div>
+
+    <!-- ЗАДАНИЕ 2 — замени слова на местоимения -->
+    <div class="card">
+        <h2>✍️ Задание 2 — замени слова на местоимения</h2>
+        <p style="margin-bottom: 1rem;">Напиши правильное объектное местоимение (me, you, him, her, it, us, them).</p>
+        <div id="task2-container" class="task"></div>
+        <div>
+            <button id="checkTask2Btn">✅ Проверить задание 2</button>
+            <button id="resetTask2Btn" class="reset-btn">⟳ Сбросить ответы</button>
+        </div>
+        <div id="result2" class="result-area"></div>
+    </div>
+
+    <!-- ЗАДАНИЕ 3 — переведи на английский -->
+    <div class="card">
+        <h2>🌍 Задание 3 — переведи на английский</h2>
+        <p style="margin-bottom: 1rem;">Используй объектные местоимения: me / him / her / it / us / them / you</p>
+        <div id="task3-container" class="task"></div>
+        <div>
+            <button id="checkTask3Btn">✅ Проверить задание 3</button>
+            <button id="resetTask3Btn" class="reset-btn">⟳ Сбросить ответы</button>
+        </div>
+        <div id="result3" class="result-area"></div>
+    </div>
+    <footer>Object Pronouns — практика с автоматической проверкой</footer>
+</div>
+
+<script>
+    // ---------- ЗАДАНИЕ 1 ----------
+    const task1Questions = [
+        { text: "She calls ___ every day. (I)", correct: "me", options: ["me", "him", "her", "us", "them", "you", "it"] },
+        { text: "I see ___ in the park. (he)", correct: "him", options: ["me", "him", "her", "us", "them", "you", "it"] },
+        { text: "They like ___. (we)", correct: "us", options: ["me", "him", "her", "us", "them", "you", "it"] },
+        { text: "Give the book to ___. (she)", correct: "her", options: ["me", "him", "her", "us", "them", "you", "it"] },
+        { text: "He knows ___. (they)", correct: "them", options: ["me", "him", "her", "us", "them", "you", "it"] },
+        { text: "We help ___. (he)", correct: "him", options: ["me", "him", "her", "us", "them", "you", "it"] },
+        { text: "She meets ___ after school. (I)", correct: "me", options: ["me", "him", "her", "us", "them", "you", "it"] },
+        { text: "I love ___. (she)", correct: "her", options: ["me", "him", "her", "us", "them", "you", "it"] },
+        { text: "They invite ___. (we)", correct: "us", options: ["me", "him", "her", "us", "them", "you", "it"] },
+        { text: "He sends a message to ___. (I)", correct: "me", options: ["me", "him", "her", "us", "them", "you", "it"] },
+        { text: "We see ___ at work. (they)", correct: "them", options: ["me", "him", "her", "us", "them", "you", "it"] },
+        { text: "She thanks ___. (he)", correct: "him", options: ["me", "him", "her", "us", "them", "you", "it"] },
+        { text: "I visit ___ on weekends. (they)", correct: "them", options: ["me", "him", "her", "us", "them", "you", "it"] },
+        { text: "They call ___. (she)", correct: "her", options: ["me", "him", "her", "us", "them", "you", "it"] },
+        { text: "He gives the present to ___. (we)", correct: "us", options: ["me", "him", "her", "us", "them", "you", "it"] }
+    ];
+
+    // ---------- ЗАДАНИЕ 2 (замена слов местоимением) ----------
+    const task2Questions = [
+        { text: "I see Anna", correct: "her", placeholder: "___" },
+        { text: "She likes Tom", correct: "him", placeholder: "___" },
+        { text: "We help our parents", correct: "them", placeholder: "___" },
+        { text: "They call John and me", correct: "us", placeholder: "___" },
+        { text: "He meets his friends", correct: "them", placeholder: "___" },
+        { text: "I love my dog", correct: "it", placeholder: "___" },
+        { text: "She invites Kate and Sam", correct: "them", placeholder: "___" },
+        { text: "We know the teacher", correct: "him", placeholder: "___" },  // teacher → him (можно him/her, но традиционно him, оставим him)
+        { text: "They visit their grandma", correct: "her", placeholder: "___" },
+        { text: "He calls his sister", correct: "her", placeholder: "___" },
+        { text: "I see the boys", correct: "them", placeholder: "___" },
+        { text: "She helps me", correct: "me", placeholder: "___" },  // "me" уже местоимение, но задание: замени слова на местоимения — She helps me (меня не заменяем), фактически объект уже me, оставим me как ответ
+        { text: "We meet the girls", correct: "them", placeholder: "___" },
+        { text: "He invites you and me", correct: "us", placeholder: "___" },
+        { text: "I know him", correct: "him", placeholder: "___" }
+    ];
+    // корректировка для teacher: преподаватель -> him (универс.)
+    // She helps me - ответ me, всё корректно.
+
+    // ---------- ЗАДАНИЕ 3 (перевод) ----------
+    const task3Questions = [
+        { text: "Я вижу его.", correct: "him" },
+        { text: "Она любит меня.", correct: "me" },
+        { text: "Мы знаем их.", correct: "them" },
+        { text: "Они приглашают нас.", correct: "us" },
+        { text: "Он звонит ей.", correct: "her" },
+        { text: "Дай это мне.", correct: "me" },
+        { text: "Это для тебя.", correct: "you" },
+        { text: "Она идёт с ним.", correct: "him" },
+        { text: "Они помогают нам.", correct: "us" },
+        { text: "Я люблю их.", correct: "them" },
+        { text: "Он видит нас.", correct: "us" },
+        { text: "Она знает его.", correct: "him" },
+        { text: "Мы приглашаем её.", correct: "her" },
+        { text: "Они дают это нам.", correct: "us" },
+        { text: "Я звоню им.", correct: "them" }
+    ];
+
+    // Хранение значений выбора/инпутов
+    let task1Values = new Array(task1Questions.length).fill("");
+    let task2Values = new Array(task2Questions.length).fill("");
+    let task3Values = new Array(task3Questions.length).fill("");
+
+    // Отрисовка задания 1 (select)
+    function renderTask1() {
+        const container = document.getElementById("task1-container");
+        container.innerHTML = "";
+        task1Questions.forEach((q, idx) => {
+            const div = document.createElement("div");
+            div.className = "question-item";
+            div.innerHTML = `
+                <span class="question-text">${q.text}</span>
+                <select data-idx="${idx}" class="task1-select">
+                    <option value="">— выбери —</option>
+                    ${q.options.map(opt => `<option value="${opt}" ${task1Values[idx] === opt ? 'selected' : ''}>${opt}</option>`).join('')}
+                </select>
+            `;
+            container.appendChild(div);
+        });
+        document.querySelectorAll(".task1-select").forEach(sel => {
+            sel.addEventListener("change", (e) => {
+                const idx = parseInt(e.target.dataset.idx);
+                task1Values[idx] = e.target.value;
+            });
+        });
+    }
+
+    // Отрисовка задания 2 (input)
+    function renderTask2() {
+        const container = document.getElementById("task2-container");
+        container.innerHTML = "";
+        task2Questions.forEach((q, idx) => {
+            const div = document.createElement("div");
+            div.className = "question-item";
+            div.innerHTML = `
+                <span class="question-text">${q.text} → I see ___</span>
+                <input type="text" class="task2-input" data-idx="${idx}" placeholder="местоимение" value="${task2Values[idx]}" style="width: 110px;">
+            `;
+            container.appendChild(div);
+        });
+        document.querySelectorAll(".task2-input").forEach(inp => {
+            inp.addEventListener("input", (e) => {
+                const idx = parseInt(e.target.dataset.idx);
+                task2Values[idx] = e.target.value.trim().toLowerCase();
+            });
+        });
+    }
+
+    // Отрисовка задания 3 (input)
+    function renderTask3() {
+        const container = document.getElementById("task3-container");
+        container.innerHTML = "";
+        task3Questions.forEach((q, idx) => {
+            const div = document.createElement("div");
+            div.className = "question-item";
+            div.innerHTML = `
+                <span class="question-text">${q.text}</span>
+                <input type="text" class="task3-input" data-idx="${idx}" placeholder="английское местоимение" value="${task3Values[idx]}" style="width: 130px;">
+            `;
+            container.appendChild(div);
+        });
+        document.querySelectorAll(".task3-input").forEach(inp => {
+            inp.addEventListener("input", (e) => {
+                const idx = parseInt(e.target.dataset.idx);
+                task3Values[idx] = e.target.value.trim().toLowerCase();
+            });
+        });
+    }
+
+    // Проверка задания 1
+    function checkTask1() {
+        let correctCount = 0;
+        const details = [];
+        for (let i = 0; i < task1Questions.length; i++) {
+            const user = task1Values[i] || "";
+            const isCorrect = user === task1Questions[i].correct;
+            if (isCorrect) correctCount++;
+            details.push(`${i+1}. ${task1Questions[i].text} → ваш ответ: "${user || '—'}" — ${isCorrect ? '✅ верно' : '❌ неверно (правильно: ' + task1Questions[i].correct + ')'}`);
+        }
+        const resultDiv = document.getElementById("result1");
+        resultDiv.innerHTML = `<strong>Результат:</strong> ${correctCount}/${task1Questions.length} правильных.<br>${details.join('<br>')}`;
+        if (correctCount === task1Questions.length) resultDiv.classList.add("correct");
+        else resultDiv.classList.remove("correct");
+        resultDiv.classList.add("result-area");
+    }
+
+    function resetTask1() {
+        task1Values.fill("");
+        renderTask1();
+        document.getElementById("result1").innerHTML = "Ответы сброшены. Выберите варианты снова.";
+    }
+
+    // Проверка задания 2
+    function checkTask2() {
+        let correctCount = 0;
+        const details = [];
+        for (let i = 0; i < task2Questions.length; i++) {
+            const user = task2Values[i] || "";
+            const correctAns = task2Questions[i].correct;
+            const isCorrect = user === correctAns;
+            if (isCorrect) correctCount++;
+            details.push(`${i+1}. ${task2Questions[i].text} → ответ: "${user || '—'}" — ${isCorrect ? '✅' : '❌ (правильно: ' + correctAns + ')'}`);
+        }
+        const resultDiv = document.getElementById("result2");
+        resultDiv.innerHTML = `<strong>Результат:</strong> ${correctCount}/${task2Questions.length} правильных.<br>${details.join('<br>')}`;
+        if (correctCount === task2Questions.length) resultDiv.classList.add("correct");
+        else resultDiv.classList.remove("correct");
+    }
+
+    function resetTask2() {
+        task2Values.fill("");
+        renderTask2();
+        document.getElementById("result2").innerHTML = "Ответы сброшены. Введите местоимения.";
+    }
+
+    // Проверка задания 3
+    function checkTask3() {
+        let correctCount = 0;
+        const details = [];
+        for (let i = 0; i < task3Questions.length; i++) {
+            const user = task3Values[i] || "";
+            const correctAns = task3Questions[i].correct;
+            const isCorrect = user === correctAns;
+            if (isCorrect) correctCount++;
+            details.push(`${i+1}. "${task3Questions[i].text}" → "${user || '—'}" — ${isCorrect ? '✅' : '❌ правильно: ' + correctAns}`);
+        }
+        const resultDiv = document.getElementById("result3");
+        resultDiv.innerHTML = `<strong>Результат:</strong> ${correctCount}/${task3Questions.length} правильных.<br>${details.join('<br>')}`;
+        if (correctCount === task3Questions.length) resultDiv.classList.add("correct");
+        else resultDiv.classList.remove("correct");
+    }
+
+    function resetTask3() {
+        task3Values.fill("");
+        renderTask3();
+        document.getElementById("result3").innerHTML = "Ответы сброшены. Введите переводы.";
+    }
+
+    // Инициализация
+    function init() {
+        renderTask1();
+        renderTask2();
+        renderTask3();
+
+        document.getElementById("checkTask1Btn").addEventListener("click", checkTask1);
+        document.getElementById("resetTask1Btn").addEventListener("click", resetTask1);
+        document.getElementById("checkTask2Btn").addEventListener("click", checkTask2);
+        document.getElementById("resetTask2Btn").addEventListener("click", resetTask2);
+        document.getElementById("checkTask3Btn").addEventListener("click", checkTask3);
+        document.getElementById("resetTask3Btn").addEventListener("click", resetTask3);
+    }
+
+    init();
+</script>
+</body>
+</html>
